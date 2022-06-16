@@ -10,6 +10,7 @@
 # CTF-uri Anterioare
 
 - [2021](CTF%202021)
+- [re-2021](CTF%202021.md)
 
 # Suplimentare
 
