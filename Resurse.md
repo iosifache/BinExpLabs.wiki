@@ -1,6 +1,6 @@
 # Informații
 
-- [Diagrame folosite în cadrul predării laboratoarelor](https://github.com/iosifache/BinExpLabs/tree/main/Resurse)
+- [Diagrame folosite în cadrul predării laboratoarelor](https://github.com/iosifache/BinExpLabs/tree/main/resources)
 - [Structura stivei la programele ELF pe arhitectura i386](https://www.win.tue.nl/~aeb/linux/hh/stack-layout.html)
 
 # Instrumente

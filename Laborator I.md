@@ -14,9 +14,9 @@
 
 # Suport
 
-<a href="https://github.com/iosifache/BinExpLabs/blob/main/Laboratoare/1%20-%20Introducere/Suport/export.pdf">
+<a href="https://github.com/iosifache/BinExpLabs/blob/main/labs/intro/support/export.pdf">
     <kbd>
-        <img src="https://raw.githubusercontent.com/iosifache/BinExpLabs/main/Laboratoare/1%20-%20Introducere/Suport/preview.png" width="400px" alt="Support preview">
+        <img src="https://raw.githubusercontent.com/iosifache/BinExpLabs/main/labs/intro/support/preview.png" width="400px" alt="Support preview">
     </kbd>
 </a>
 
