@@ -54,3 +54,16 @@ Instalarea este efectuată prin rularea comenzilor de mai jos:
 git clone https://github.com/longld/peda.git ~/peda
 echo "source ~/peda/peda.py" >> ~/.gdbinit
 ```
+# AFL++ cu Suport QEMU
+
+AFL++ este un *fuzzer* de tip blackbox, cu suport de testare a executabilelor (fără a avea acces la codul sursă) prin intermediul QEMU.
+
+Pentru rularea comenzilor de mai jos, asigurați-vă că Docker este instalat.
+
+```
+docker pull aflplusplus/aflplusplus
+docker run -ti -v /location/of/your/target:/src aflplusplus/aflplusplus
+make
+cd qemu_mode
+./build_qemu_support.sh
+```

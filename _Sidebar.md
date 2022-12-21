@@ -3,6 +3,7 @@
 # Laboratoare
 
 1. [Laborator I](Laborator-I)
+2. [Laborator II](Laborator-II)
 
 # Suplimentare
 
