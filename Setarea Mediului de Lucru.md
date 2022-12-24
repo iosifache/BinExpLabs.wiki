@@ -63,6 +63,11 @@ Pentru rularea comenzilor de mai jos, asigurați-vă că Docker este instalat.
 ```
 docker pull aflplusplus/aflplusplus
 docker run -ti -v /location/of/your/target:/src aflplusplus/aflplusplus
+```
+
+După rularea ultimei comenzi, o sesiune de terminal se va deschide. Ea permite rularea următoarelor comenzi înăuntrul container-ului:
+
+```
 make
 cd qemu_mode
 ./build_qemu_support.sh
