@@ -4,6 +4,7 @@
 
 1. [Laborator I](Laborator-I)
 2. [Laborator II](Laborator-II)
+3. [Laborator III](Laborator-III)
 
 # Suplimentare
 
