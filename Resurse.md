@@ -8,6 +8,7 @@ Aceste instrumente sunt suplimentare celor din fișierul pentru setarea mediului
 
 - [CyberChef](https://gchq.github.io/CyberChef/), un set de instrumente online
 - [Generator online de șabloane ciclice](https://wiremask.eu/tools/buffer-overflow-pattern-generator)
+- [shell-storm.org](http://shell-storm.org/shellcode/), o bază de date de *shellcode*-uri
 
 # Ghiduri
 

@@ -16,7 +16,7 @@
 
 <a href="https://github.com/iosifache/BinExpLabs/blob/main/labs/intro/support/export.pdf">
     <kbd>
-        <img src="https://raw.githubusercontent.com/iosifache/BinExpLabs/main/labs/intro/support/preview.png" width="400px" alt="Support preview">
+        <img src="https://raw.githubusercontent.com/iosifache/BinExpLabs/main/labs/intro/support/preview.png" width="400px" alt="Preview">
     </kbd>
 </a>
 
