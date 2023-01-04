@@ -31,4 +31,4 @@ Rolul acestei sarcini este de a observa modul în care un *shellcode* este creat
 
 ## 3 - Folosirea Apelului de Sistem `execve` în *Shellcode* 💁
 
-Folosind Ghidra, identificați vulnerabilitatea executabilului ultimului exercițiu din al doilea laborator, `essay-checker.elf`, și căutați un *shellcode* pe *website*-ul [shell-storm.org](http://shell-storm.org/shellcode/) care să lanseze în execuție programele `/bin/bash` sau `/bin/sh`. Combinând aceste două informații și utilizând simbolul `helper`, creați un *payload* care să exploateze executabilul pentru lansarea în execuție a unui *shell*.
+Folosind Ghidra, identificați vulnerabilitatea executabilului ultimului exercițiu din al doilea laborator, `essay-checker.elf`. Căutați un *shellcode* pe *website*-ul [shell-storm.org](http://shell-storm.org/shellcode/) care să lanseze în execuție `/bin/bash` sau `/bin/sh`. Combinând aceste două informații și utilizând simbolul `helper`, creați un *payload* care să exploateze executabilul pentru lansarea în execuție a unui *shell*.
